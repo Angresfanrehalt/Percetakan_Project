@@ -1,0 +1,11 @@
+ORD001;Angres Fanrehalt;Buku;5;250000.0
+ORD002;Hondabes;Brosur;500;150000.0
+ORD003;Elang Trans;Spanduk;3;120000.0
+ORD004;Zikri;Kartu Nama;2;75000.0
+ORD005;Pak Sam;Buku;10;500000.0
+ORD006;Agung;Brosur;100;45000.0
+ORD007;Bu Nita;Kartu Nama;4;150000.0
+ORD008;Nasru;Spanduk;1;50000.0
+ORD009;Tommy;Buku;2;110000.0
+ORD010;MANTO;Spanduk;100;50000.0
+ORD011;Tarisa;Spanduk;5;20000.0
